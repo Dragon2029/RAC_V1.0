@@ -1,0 +1,4 @@
+sounddevice
+scipy.io.wavfile
+pyautogui
+vidstream
