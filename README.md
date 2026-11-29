@@ -3,13 +3,15 @@
 وصف مختصر في سطر أو اتنين عن المشروع وهدفه.
 
 ## ✨ المميزات
-- ميزة 1
-- ميزة 2
-- ميزة 3
+- Reverse Shell on TCP/IP
+- Screen Shot / Screen share live
+- Record (seconds)
+- Download Files / Upload Files
+- Connect with many target on server 
+- Full control on Powershell / Bash
 
 ## 🛠️ التقنيات المستخدمة
-- اللغة / الـ Framework
-- المكتبات الأساسية
+- Python3
 
 ## 📂 هيكل المشروع
 ​```
@@ -39,19 +41,35 @@ cd RAC_V1.0
 ### التشغيل
 ​```bash
 # أمر التشغيل
+#create new enviroment folder
+
+python3 -m venv .env
+
+#activate enviroment
+
+source .env/bin/activate
+
+#install libraries
 pip install -r requirements.txt
+
+#run remote access control
 python3 rmc.py
 
 ​```
-
+### تحويل الملف لى EXE  :
+```bash
+cd Target
+python3 Builder.py
+```
 ## 📖 الاستخدام
-شرح بسيط أو مثال على طريقة الاستخدام.
+اولاً : هيطلب منك تدخل IP / Port قبل عمل ملف EXE هتكتبه و بعد كده هتعدل ملف الاستماع
+ثانيا: بعد تحويل الملف لـ EXE :
+1 - هتاخد الملف و هضيفة فى الويندوز و هتشغله باستخدام double click
+2 - هتشغل الـ rac.py هتنتظر الاتصال الى جاي من الـ Target
 
-## 🤝 المساهمة
-أي مساهمة مرحب بيها. افتح Issue أو ابعت Pull Request.
 
-## 📄 الرخصة
-حدد الرخصة (مثلاً MIT).
+
 
 ## 👤 المطوّر
 [Dragon2029](https://github.com/Dragon2029)
+Eng.Fouad Mohamed
