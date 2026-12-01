@@ -22,24 +22,24 @@
 	- scipy 
 
 ## 📂 هيكل المشروع
-​```
-RAC_V1.0/
+​``` 
 
-├── Target/
+  RAC_V1.0/
+    ├── Target/
 
-    ├── Builder.py 
+      ├── Builder.py 
 
-    ├── hidin-import.txt 
+      ├── hidin-import.txt 
 
-    ├── icon.ico 
+      ├── icon.ico 
 
-    ├── target.py 
+      ├── target.py 
 
-├── requirements.txt 
+    ├── requirements.txt 
 
-├── rmc.py 
- 
-└── README.md 
+    ├── rmc.py 
+  
+    └── README.md 
 
 ​```
 
