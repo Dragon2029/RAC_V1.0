@@ -16,22 +16,30 @@
 ## 🛠️ التقنيات المستخدمة
 - python3
 - المكتبات المستخدمة:
-	- vidstrem
-	- sounddevice
-	- pyautogui
-	- scipy
+	- vidstrem 
+	- sounddevice 
+	- pyautogui 
+	- scipy 
 
 ## 📂 هيكل المشروع
 ​```
 RAC_V1.0/
 ├── Target/
+
   ├── Builder.py
+
   ├── hidin-import.txt
+
   ├── icon.ico
+
   ├── target.py
+
 ├── requirements.txt
+
 ├── rmc.py
+
 └── README.md
+
 ​```
 
 ## 🚀 طريقة التشغيل
@@ -59,24 +67,24 @@ pip install -r requirements.txt
 cd Target
 python3 Builder.py # type an (IP address or domain) and Port number
 ​```
-#### أو بأستخدام auto-py-to-exe
+#### أو بأستخدام auto-py-to-exe 
 ```bash
-pip install auto-py-to-exe
-auto-py-to-exe
+pip install auto-py-to-exe 
+auto-py-to-exe 
 ```
 ### تشغيل الخادم
 ```bash
-python3 rmc.py
+python3 rmc.py 
 ```
 
-## 📖 الاستخدام
+## 📖 الاستخدام 
 
-1- اولاً: تأكد من تعديل الـ IP و الـ Port فى الخادم. 
+1- اولاً: تأكد من تعديل الـ IP و الـ Port فى الخادم.  
 2- ثانياً: نقل ملف target.exe الى جهاز الويندوز. 
 3- ثالثاً: تشغيل الخادم لإستقبال الإتصال من target.exe.
 4- رابعاً: تشغيل الـ target.exe فى الويندوز. 
 
 
 ## 👤 المطوّر
-[Dragon2029](https://github.com/Dragon2029)
+[Dragon2029](https://github.com/Dragon2029) 
 Eng. Fouad Mohamed
